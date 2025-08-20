@@ -1,0 +1,77 @@
+body {
+  background: linear-gradient(to bottom, #cc6699, #333366);
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#container {
+  padding: 2rem 1rem;
+}
+
+.card-custom {
+  border-radius: 20px;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+  position: relative;
+  background-color: #fff;
+}
+
+.card-custom:hover {
+  transform: translateY(-5px);
+}
+
+/* صورة الخلفية */
+.card-img {
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px 20px 0 0;
+  position: relative;
+  z-index: 1;
+}
+
+/* صورة الشخصية في وسط الجزء العلوي */
+.img-2 {
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  top: 30px; /* داخل الجزء العلوي (ربع الكارت تقريبًا) */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* جسم البطاقة */
+.card-body,
+.p-4 {
+  text-align: center;
+  border-radius: 0 0 20px 20px;
+  color: black;
+  position: relative;
+  z-index: 3;
+  background-color: #fff;
+}
+
+/* عنوان المستوى */
+.le {
+  color: #ff9933;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 80px; /* حتى لا تتصادم مع صورة الشخصية */
+  margin-bottom: 0.5rem;
+}
+
+/* النص في الصفوف */
+.row {
+  color: black;
+  text-align: center;
+}
+
+.card .container {
+  border-radius: 0 0 20px 20px;
+}
